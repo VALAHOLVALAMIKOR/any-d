@@ -1,0 +1,32 @@
+[
+  {
+    "name": "atika",
+    "email": "attilagamer20060313@gmail.com",
+    "message": "dsdasdasd",
+    "timestamp": "2025-07-13T14:39:32.914Z"
+  },
+  {
+    "id": "1752419418743",
+    "name": "atika",
+    "email": "baranyi20060313@gmail.com",
+    "message": "Üdvözletem!\nSzeretnék időpontot kérni, hogy behozhassam önökhöz az asztali számítógépemet egy takarításra, és egy windows telepítésre!\nVálaszukat előre is küszönöm!\nÜdv\nBA",
+    "timestamp": "2025-07-13T15:10:18.743Z",
+    "answered": true
+  },
+  {
+    "id": "1753123772765",
+    "name": "dasdasdas",
+    "email": "attilagamer20060313@gmail.com",
+    "message": "dasdasds",
+    "timestamp": "2025-07-21T18:49:32.765Z",
+    "answered": false
+  },
+  {
+    "id": "1753123818124",
+    "name": "asd",
+    "email": "krumpadrian@gmail.com",
+    "message": "adssa",
+    "timestamp": "2025-07-21T18:50:18.124Z",
+    "answered": false
+  }
+]

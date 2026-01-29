@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hibajegy leadás — PC Szerviz</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="page-grid"></div>
+
+    <header class="header-container">
+        <div class="top-bar">
+            <div class="container">
+                <p><i class="fas fa-map-marker-alt"></i> 1234 Budapest, Példa utca 5. | <i class="fas fa-phone"></i> +36 30 123 4567 | <i class="fas fa-home"></i> Példa Szerviz</p>
+            </div>
+        </div>
+        <nav class="navbar">
+            <div class="container">
+                <a href="/" class="nav-logo">PC Szerviz</a>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="/" class="nav-link">Kezdőlap</a></li>
+                    <li class="nav-item"><a href="ticket.html" class="nav-link">Hibajegy</a></li>
+                    <li class="nav-item"><a href="status.html" class="nav-link">Állapot</a></li>
+                    <li class="nav-item"><a href="map.html" class="nav-link">Térkép</a></li>
+                </ul>
+                <a class="btn btn-ghost nav-cta" href="status.html">Állapotkövetés</a>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="portal">
+        <section class="portal-hero">
+            <div class="container portal-hero-inner glass">
+                <div>
+                    <p class="eyebrow">Hibajegy leadás</p>
+                    <h1>Írd le a hibát, mi pedig azonnal ránézünk.</h1>
+                    <p class="portal-lead">Név, elérhetőség, eszköz típus és a hiba leírása — ennyi kell a gyors diagnózishoz.</p>
+                </div>
+                <div class="portal-hero-badges">
+                    <span class="chip">Gyors visszajelzés</span>
+                    <span class="chip">Státuszkövetés</span>
+                    <span class="chip">Garanciával</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="portal-content">
+            <div class="container">
+                <div class="portal-grid">
+                    <form id="ticket-form" class="portal-card glass">
+                        <h2>Hibajegy részletei</h2>
+                        <label>
+                            Név
+                            <input type="text" name="name" required>
+                        </label>
+                        <label>
+                            Telefonszám
+                            <input type="tel" name="phone" required>
+                        </label>
+                        <label>
+                            E-mail
+                            <input type="email" name="email" required>
+                        </label>
+                        <label>
+                            Eszköz típusa
+                            <select name="deviceType" required>
+                                <option value="">Válassz típust</option>
+                                <option>Laptop</option>
+                                <option>Asztali PC</option>
+                                <option>Szerver</option>
+                                <option>Más</option>
+                            </select>
+                        </label>
+                        <label>
+                            Hiba leírása
+                            <textarea name="issue" rows="5" required></textarea>
+                        </label>
+                        <button type="submit" class="btn btn-primary portal-submit">Hibajegy küldése</button>
+                        <p id="ticket-status" class="portal-status"></p>
+                    </form>
+
+                    <div class="portal-card glass">
+                        <h2>Mit kapsz vissza?</h2>
+                        <p>Beküldés után kapsz egy egyedi kódot. Ezzel bármikor megnézheted a javítás állapotát.</p>
+                        <div id="ticket-result" class="portal-result hidden">
+                            <p class="result-label">A hibajegy kódja:</p>
+                            <div class="result-code" id="ticket-code">TN-XXXXXX</div>
+                            <a id="ticket-link" class="btn btn-ghost" href="status.html">Állapot megnyitása</a>
+                        </div>
+                        <div class="portal-help">
+                            <p><i class="fas fa-circle-info"></i> A kódot e-mailben is elküldjük, ha szükséges.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-bottom">
+            <p>&copy; 2025 PC Szerviz. Minden jog fenntartva.</p>
+        </div>
+    </footer>
+
+    <script src="/JavaScript/script.js"></script>
+    <script src="/JavaScript/portal-tickets.js"></script>
+</body>
+</html>

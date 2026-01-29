@@ -1,0 +1,305 @@
+﻿<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="theme-color" content="#1bb566">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PC Szerviz — Futurisztikus szerviz arculat</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="page-grid"></div>
+    <div id="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <header class="header-container">
+        <div class="top-bar">
+            <div class="container">
+                <p><i class="fas fa-map-marker-alt"></i> 1234 Budapest, Példa utca 5. | <i class="fas fa-phone"></i> +36 30 123 4567 | <i class="fas fa-home"></i> Példa Szerviz</p>
+            </div>
+        </div>
+        <nav class="navbar">
+            <div class="container">
+                <a href="/" class="nav-logo">PC Szerviz</a>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="#hero" class="nav-link">Kezdőlap</a></li>
+                    <li class="nav-item"><a href="#services" class="nav-link">Szolgáltatások</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">Rólunk</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Kapcsolat</a></li>
+                    <li class="nav-item"><a href="ticket.html" class="nav-link">Hibajegy</a></li>
+                    <li class="nav-item"><a href="status.html" class="nav-link">Állapot</a></li>
+                    <li class="nav-item"><a href="map.html" class="nav-link">Térkép</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <a class="btn btn-ghost nav-cta" href="ticket.html">Hibajegy leadás</a>
+                    <div class="hamburger">
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <canvas id="heroCanvas"></canvas>
+            <div class="hero-glow"></div>
+            <div class="container hero-content">
+                <div class="hero-label">Hardcore IT crew</div>
+                <h1 class="hero-title">Éles, gyors, kompromisszummentes szerviz.</h1>
+                <h2 class="hero-subtitle"><span id="typewriter"></span></h2>
+                <p class="hero-lead">Laptop, PC vagy szerver — a hibát nem csak javítjuk, hanem stabilabbá is tesszük. Válaszd a prémium, neon-rideg arculatot.</p>
+                <div class="hero-cta">
+                    <a href="ticket.html" class="btn btn-primary">Hibajegy leadása</a>
+                    <a href="status.html" class="btn btn-ghost">Állapotkövetés</a>
+                </div>
+                <div class="hero-meta">
+                    <div class="chip">24/7 diagnózis</div>
+                    <div class="chip">Helyszíni kiszállás</div>
+                    <div class="chip">Garancia minden munkára</div>
+                </div>
+                <ul class="hero-stats">
+                    <li><span class="stat-number">3500+</span><span class="stat-label">sikeres javítás</span></li>
+                    <li><span class="stat-number">4.9</span><span class="stat-label">ügyfélelégedettség</span></li>
+                    <li><span class="stat-number">45 perc</span><span class="stat-label">gyors diagnózis</span></li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="services" class="services-section reveal">
+            <div class="container">
+                <div class="section-head">
+                    <p class="eyebrow">Szolgáltatásaink</p>
+                    <h2>Szerviz, ami nem ismer kompromisszumot</h2>
+                    <p class="section-subtitle">Kézzelfogható sebesség, átlátható árak, neonba mártott minőség.</p>
+                </div>
+                <div class="service-grid">
+                    <div class="service-card">
+                        <i class="fas fa-laptop-medical"></i>
+                        <h3>PC & Laptop javítás</h3>
+                        <p>Hardver- és szoftverhibák felderítése, alkatrészcsere, teljes tuning.</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-shield-virus"></i>
+                        <h3>Vírusirtás & biztonság</h3>
+                        <p>Kártevők eltávolítása, biztonsági rések zárása, védelem felhúzása.</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-database"></i>
+                        <h3>Adatmentés</h3>
+                        <p>Elveszett adatok mentése HDD-ről, SSD-ről, RAID-ból — higgadt precizitással.</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-microchip"></i>
+                        <h3>Hardveres bővítés</h3>
+                        <p>Memória, háttértár, GPU, hűtés — új szintre toljuk a gépedet.</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-rocket"></i>
+                        <h3>Rendszerkarbantartás</h3>
+                        <p>Optimalizálás, portalanítás, szoftverfrissítés, hogy minden gyors maradjon.</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-gamepad"></i>
+                        <h3>Egyedi PC építés</h3>
+                        <p>Gamer vagy munkaállomás? Megtervezzük, összerakjuk, finomhangoljuk.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section reveal">
+            <div class="container about-grid">
+                <div class="about-copy">
+                    <p class="eyebrow">Rólunk</p>
+                    <h2>Csapat, aki nem hagy cserben</h2>
+                    <p class="about-text">Több évnyi tereptapasztalat, laborpontosságú diagnosztika, és egy crew, aki addig nem áll meg, amíg a géped nem fut hibátlanul.</p>
+                    <div class="pillars">
+                        <div class="pillar">
+                            <span class="dot"></span>
+                            <div>
+                                <h4>Átlátható kommunikáció</h4>
+                                <p>Mindig tudod, mi történik a gépeddel, rejtett költségek nélkül.</p>
+                            </div>
+                        </div>
+                        <div class="pillar">
+                            <span class="dot"></span>
+                            <div>
+                                <h4>Precíz műszaki munka</h4>
+                                <p>Minőségi alkatrészekkel, dokumentált lépésekkel dolgozunk.</p>
+                            </div>
+                        </div>
+                        <div class="pillar">
+                            <span class="dot"></span>
+                            <div>
+                                <h4>Gyors reagálás</h4>
+                                <p>Diagnózis órákon belül, javítás a lehető legrövidebb időn.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-panel">
+                    <div class="panel-header">
+                        <span class="ping"></span>
+                        <p>Stabilitás monitorozva</p>
+                    </div>
+                    <div class="panel-body">
+                        <div class="stat-card">
+                            <p class="stat-label">Átlagos javítási idő</p>
+                            <p class="stat-value">36 óra</p>
+                        </div>
+                        <div class="stat-card">
+                            <p class="stat-label">Garanciális arány</p>
+                            <p class="stat-value">99.2%</p>
+                        </div>
+                        <div class="stat-card">
+                            <p class="stat-label">Ügyfél visszatérés</p>
+                            <p class="stat-value">68%</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="ticket-flow-section reveal">
+            <div class="container">
+                <div class="section-head">
+                    <p class="eyebrow">Hibajegy flow</p>
+                    <h2>Leadás → diagnózis → kész</h2>
+                    <p class="section-subtitle">Pár lépés, teljes átláthatóság. Hibajegyet nyitsz, mi pedig végig visszajelzünk.</p>
+                </div>
+                <div class="ticket-flow-grid">
+                    <div class="ticket-card glass">
+                        <span class="step-number">01</span>
+                        <h3>Hibajegy leadás</h3>
+                        <p>Töltsd ki az űrlapot, kapsz egy egyedi kódot.</p>
+                        <a href="ticket.html" class="btn btn-primary">Hibajegy küldése</a>
+                    </div>
+                    <div class="ticket-card glass">
+                        <span class="step-number">02</span>
+                        <h3>Gyors diagnózis</h3>
+                        <p>Rövid időn belül visszajelzünk a hiba okáról.</p>
+                        <span class="chip">Státusz frissítés</span>
+                    </div>
+                    <div class="ticket-card glass">
+                        <span class="step-number">03</span>
+                        <h3>Állapotkövetés</h3>
+                        <p>Bármikor ellenőrizheted a javítás állapotát a kóddal.</p>
+                        <a href="status.html" class="btn btn-ghost">Státusz lekérés</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section reveal">
+            <div class="container">
+                <div class="section-head">
+                    <p class="eyebrow">Kapcsolat</p>
+                    <h2>Lépj velünk kapcsolatba</h2>
+                    <p class="section-subtitle">Írj, hívj, vagy ugorj be — a rendszered stabilitása nálunk alap.</p>
+                </div>
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <h3>Elérhetőségeink</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> 1234 Budapest, Minta utca 5.</p>
+                        <p><i class="fas fa-phone"></i> +36 30 123 4567</p>
+                        <p><i class="fas fa-envelope"></i> info@pcszerviz.hu</p>
+                        <p><i class="fas fa-clock"></i> H-P: 9:00 - 17:00</p>
+                        <div class="contact-badges">
+                            <span class="chip">Expressz időpont</span>
+                            <span class="chip">Online státusz</span>
+                        </div>
+                    </div>
+                    <div class="contact-form">
+                        <h3>Írj nekünk üzenetet</h3>
+                        <form id="contact-form">
+                            <input type="text" id="name" name="name" placeholder="Név" required>
+                            <input type="email" id="email" name="email" placeholder="E-mail cím" required>
+                            <textarea id="message" name="message" placeholder="Üzenet" rows="5" required></textarea>
+                            <button type="submit" class="btn btn-primary">Küldés</button>
+                        </form>
+                        <p id="form-status"></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-cta">
+            <div class="container">
+                <div class="footer-cta-inner glass">
+                    <div>
+                        <p class="cta-kicker">Van hibajegyed vagy sürgős kérdésed?</p>
+                        <h3>Írj ránk most, a szervizcsapat online.</h3>
+                    </div>
+                    <div class="cta-actions">
+                        <a href="ticket.html" class="btn btn-primary">Hibajegy leadása</a>
+                        <a href="status.html" class="btn btn-ghost">Állapotkövetés</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-grid glass">
+            <div class="footer-col reveal">
+                <h3>PC Szerviz</h3>
+                <p>Gyors, pontos, neonéles szerviz. Mi vagyunk a háttérben futó csapat, aki minden bitre vigyáz.</p>
+                <div class="footer-badges">
+                    <span class="chip">24/7 diagnózis</span>
+                    <span class="chip">Garancia</span>
+                    <span class="chip">Állapotkövetés</span>
+                </div>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="footer-col reveal">
+                <h4>Gyorslinkek</h4>
+                <ul>
+                    <li><a href="/#hero">Kezdőlap</a></li>
+                    <li><a href="/#services">Szolgáltatások</a></li>
+                    <li><a href="/#about">Rólunk</a></li>
+                    <li><a href="ticket.html">Hibajegy</a></li>
+                    <li><a href="status.html">Állapot</a></li>
+                    <li><a href="/#contact">Kapcsolat</a></li>
+                    <li><a href="/map.html">Térkép</a></li>
+                </ul>
+            </div>
+            <div class="footer-col reveal">
+                <h4>Szolgáltatások</h4>
+                <ul>
+                    <li><a href="/#services">PC & Laptop javítás</a></li>
+                    <li><a href="/#services">Vírusirtás</a></li>
+                    <li><a href="/#services">Adatmentés</a></li>
+                    <li><a href="/#services">Hardveres bővítés</a></li>
+                    <li><a href="/#services">Egyedi PC építés</a></li>
+                </ul>
+            </div>
+            <div class="footer-col reveal">
+                <h4>Kapcsolat</h4>
+                <p><i class="fas fa-map-marker-alt"></i> 1234 Budapest, Példa utca 5.</p>
+                <p><i class="fas fa-phone"></i> +36 30 123 4567</p>
+                <p><i class="fas fa-envelope"></i> info@pcszerviz.hu</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 PC Szerviz. Minden jog fenntartva.</p>
+        </div>
+    </footer>
+
+    <script src="/JavaScript/Loader.js"></script>
+    <script src="/JavaScript/reveal.js"></script>
+    <script src="/JavaScript/script.js"></script>
+    <script src="/JavaScript/animations.js"></script>
+</body>
+</html>
